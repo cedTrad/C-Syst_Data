@@ -1,0 +1,26 @@
+# Ignorer les fichiers Python compilés et caches
+*.pyc
+__pycache__/
+
+# Ignorer les environnements virtuels et fichiers de configuration locaux
+.venv/
+venv/
+env/
+ENV/
+.env
+*.pyo
+*.pyd
+
+# Ignorer les fichiers et dossiers Git
+.git
+.gitignore
+
+
+# Fichiers ou dossiers liés aux données de trading
+*.db
+*.joblib
+*.parquet
+
+# Dossiers temporaires
+tmp/
+*._tmp
